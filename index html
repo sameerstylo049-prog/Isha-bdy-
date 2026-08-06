@@ -1,0 +1,92 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Happy Birthday Isha ❤️</title>
+
+<style>
+body{
+margin:0;
+font-family:Arial;
+background:linear-gradient(135deg,#ff9ecf,#ffd6e7);
+text-align:center;
+overflow:hidden;
+color:#fff;
+}
+h1{margin-top:50px;font-size:40px;}
+p{font-size:20px;}
+button{
+padding:12px 25px;
+margin:15px;
+border:none;
+border-radius:30px;
+font-size:18px;
+cursor:pointer;
+}
+#yes{background:#ff2d75;color:white;}
+#no{background:white;color:#ff2d75;position:relative;}
+#msg{display:none;margin-top:30px;font-size:24px;}
+.heart{
+position:absolute;
+color:red;
+font-size:20px;
+animation:fly 5s linear infinite;
+}
+@keyframes fly{
+0%{transform:translateY(100vh);}
+100%{transform:translateY(-100vh);}
+}
+</style>
+</head>
+
+<body>
+
+<h1>🎂 Happy Birthday Isha ❤️</h1>
+
+<p>Mere paas tumhare liye ek chhota sa surprise hai 🥹</p>
+
+<h2>Mujhse pyaar karti ho? 😏</h2>
+
+<button id="yes">❤️ Haan</button>
+<button id="no">💔 Naa</button>
+
+<div id="msg">
+<h2>🥹 Mujhe pata tha!</h2>
+<p>
+Happy Birthday Meri Jaan ❤️<br><br>
+
+Tum meri life ki sabse pyari smile ho.<br>
+Hamesha aise hi khush rehna.<br><br>
+
+🎂 Happy Birthday Isha ❤️<br>
+I Love You Forever 💖
+</p>
+</div>
+
+<script>
+const no=document.getElementById("no");
+
+no.addEventListener("mouseover",()=>{
+no.style.position="absolute";
+no.style.left=Math.random()*(window.innerWidth-120)+"px";
+no.style.top=Math.random()*(window.innerHeight-60)+"px";
+});
+
+document.getElementById("yes").onclick=()=>{
+document.getElementById("msg").style.display="block";
+};
+
+setInterval(()=>{
+let h=document.createElement("div");
+h.innerHTML="❤️";
+h.className="heart";
+h.style.left=Math.random()*100+"vw";
+h.style.fontSize=(20+Math.random()*20)+"px";
+document.body.appendChild(h);
+setTimeout(()=>h.remove(),5000);
+},300);
+</script>
+
+</body>
+</html>
